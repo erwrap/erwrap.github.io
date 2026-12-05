@@ -75,6 +75,16 @@ body {
 .bc1 { background-color: #924fdc; }
 .bc2 { background-color: #534ed9; }
 .bc3 { background-color: #22c278; }
+
+.bigpara {
+	margin: auto;
+	max-width: min(90vw, 600px);
+	background-color: #f4ecd8;
+	height: 100vh;
+	padding: 2vw;
+	color: black;
+}
+
 .card_content {
 	width: 100%;
 	margin: auto;
